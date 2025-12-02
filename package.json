@@ -1,0 +1,25 @@
+{
+  "name": "jsexcel",
+  "version": "1.0.0",
+  "description": "Pure Javascript Excel Application",
+  "keywords": [
+    "js",
+    "javascript",
+    "excel"
+  ],
+  "homepage": "https://github.com/Kutttybay/excel-practice-js#readme",
+  "bugs": {
+    "url": "https://github.com/Kutttybay/excel-practice-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kutttybay/excel-practice-js.git"
+  },
+  "license": "ISC",
+  "author": "Daulet",
+  "type": "commonjs",
+  "main": "webpack.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
