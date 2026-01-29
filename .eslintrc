@@ -6,10 +6,11 @@
         "node": true
     },
     "rules": {
-        "semy": "off",
+        "linebreak-style": "off",
+        "semi": ["error", "always"],
         "arrow-parens": "off",
         "comma-dangle": "off",
-        "require-jsdoc": "off",
+        "require-jsdoc": "off"
     },
     "extends": ["eslint:recommended", "google"]
 }
