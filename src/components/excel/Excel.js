@@ -14,6 +14,10 @@ export class Excel {
       // $el.classList.add(Component.className);
       const $el = $.create('div', Component.className);
       const component = new Component($($el));
+      // Debug
+      if (component.name) {
+        window['c' + component.name] = component;
+      }
       $el.innerHTML = component.toHTML();
       $root.append($el);
       return component;
